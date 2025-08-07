@@ -1,0 +1,107 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background: url(IMG_20250719_200457.png);
+    height: 100vh;
+    background-size: 100% 100%;
+}
+
+.container .navbar{
+    width: 100%;
+    height: 80px;
+    background-color: aqua;
+}
+
+.navbar .logo{
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.navbar .logo a{
+    text-decoration: none;
+    font-size: 30px;
+    font-family: sans-serif;
+    color: aliceblue;
+}
+
+
+.navbar ul{
+    float: right;
+}
+
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 8px;
+    line-height: 80px;
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 6px 13px;
+}
+
+.navbar ul li a.active,
+.navbar ul li a:hover{
+    background-color: chocolate;
+    border-radius: 2px;
+}
+
+.container .center h1{
+    position:absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: sans-serif;
+    color: firebrick;
+    font-size: 50px;
+}
+
+.anilar{
+    position: absolute;
+    top: 102%;
+    left: 4%;
+    transform: translate(-50%,-50%);
+    font-family: sans-serif;
+    color: blue;
+    font-size: 30px;
+}
+
+.yazi{
+    position: absolute;
+    top: 125%;
+    left: 78%;
+    transform: translate(-50%,-50%);
+    font-family: sans-serif;
+    color: black;
+    font-size: 45px;
+}
+
+.link{
+    position: absolute;
+    top: 203%;
+    left: 60%;
+    transform: translate(-50%,-50%);
+    font-family: sans-serif;
+    color: crimson;
+    font-size: 30px;
+}
+
+.yazii{
+    position: absolute;
+    top: 210%;
+    left: 68%;
+    transform: translate(-50%,-50%);
+    font-family: sans-serif;
+    color: black;
+    font-size: 40px;
+}
